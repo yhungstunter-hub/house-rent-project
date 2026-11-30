@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Lagos House Rent Calculator</title>
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+
+  <body>
+    <h1>House Rent Calculator</h1>
+
+    <p>Find apartments you can afford in Lagos.</p>
+
+    <label for="salary">Enter your monthly salary:</label>
+
+    <input
+      type="number"
+      id="salary"
+      placeholder="Enter your monthly salary"
+      min="1"
+    />
+
+    <label for="lga">Select Local Government Area:</label>
+
+    <select id="lga">
+      <option value="">Choose a Local Government</option>
+
+      <option value="agege">Agege</option>
+
+      <option value="ajeromi-ifelodun">Ajeromi-Ifelodun</option>
+
+      <option value="alimosho">Alimosho</option>
+
+      <option value="amuwo-odofin">Amuwo-Odofin</option>
+
+      <option value="apapa">Apapa</option>
+
+      <option value="badagry">Badagry</option>
+
+      <option value="epe">Epe</option>
+
+      <option value="eti-osa">Eti-Osa</option>
+
+      <option value="ibeju-lekki">Ibeju-Lekki</option>
+
+      <option value="ifako-ijaiye">Ifako-Ijaiye</option>
+
+      <option value="ikeja">Ikeja</option>
+
+      <option value="ikorodu">Ikorodu</option>
+
+      <option value="kosofe">Kosofe</option>
+
+      <option value="lagos-island">Lagos Island</option>
+
+      <option value="lagos-mainland">Lagos Mainland</option>
+
+      <option value="mushin">Mushin</option>
+
+      <option value="ojo">Ojo</option>
+
+      <option value="oshodi-isolo">Oshodi-Isolo</option>
+
+      <option value="shomolu">Shomolu</option>
+
+      <option value="surulere">Surulere</option>
+    </select>
+
+    <button type="button" id="check">Check</button>
+
+    <div id="resultPopup" class="popup">
+      <div class="popup-content">
+        <button type="button" id="closePopup" class="close-button">
+          &times;
+        </button>
+
+        <h2>Your Rent Affordability Results</h2>
+
+        <div id="result"></div>
+      </div>
+    </div>
+
+    <script src="./js/house.js"></script>
+  </body>
+</html>
